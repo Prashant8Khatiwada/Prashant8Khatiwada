@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Prashant Khatiwada</h1>
+<h1 align="center">Hi , I'm Prashant Khatiwada</h1>
 <h3 align="center">A passionate frontend developer from Kathmandu</h3>
 
 
